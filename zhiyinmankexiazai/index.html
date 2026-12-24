@@ -1,0 +1,1129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知音漫客下载_知音漫客APP官方下载_漫画阅读客户端下载</title>
+<meta name="description" content="知音漫客下载官方页面，提供知音漫客APP正版客户端下载、安装步骤与版本更新说明，涵盖热门国漫、连载杂志与离线阅读功能。">
+<meta name="keywords" content="知音漫客下载,知音漫客APP下载,知音漫客客户端,国漫下载,漫画阅读">
+<link rel="canonical" href="https://www.zhiyinmanke.example/">
+<meta property="og:title" content="知音漫客下载_知音漫客APP官方下载_漫画阅读客户端下载">
+<meta property="og:description" content="知音漫客下载官方页面，提供知音漫客APP正版客户端下载、安装步骤与版本更新说明，涵盖热门国漫、连载杂志与离线阅读功能。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e8462f;
+  --brand-dark:#b8321f;
+  --brand-soft:#fde9e5;
+  --accent:#1f6feb;
+  --accent-soft:#e6effd;
+  --ink:#17202a;
+  --ink-2:#3d4a57;
+  --ink-3:#6b7887;
+  --line:#e3e8ee;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(23,32,42,.08);
+  --shadow-lg:0 18px 44px rgba(23,32,42,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:.01em}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.2rem;
+  letter-spacing:.02em;white-space:nowrap;color:var(--ink);
+}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:none;
+  background:linear-gradient(140deg,var(--brand),#ff8a5b);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(232,70,47,.32);
+}
+.logo span small{display:block;font-size:.62rem;font-weight:600;color:var(--ink-3);letter-spacing:.14em}
+.nav-toggle{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;font-size:.9rem;font-weight:700;color:var(--ink);cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.15rem;margin-left:auto}
+.nav a{
+  padding:.5rem .78rem;border-radius:10px;font-size:.93rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav .nav-cta{
+  background:linear-gradient(135deg,var(--brand),#ff7a52);color:#fff;margin-left:.5rem;
+  box-shadow:0 6px 16px rgba(232,70,47,.28);
+}
+.nav .nav-cta:hover{background:var(--brand-dark);color:#fff;transform:translateY(-1px)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%, #ffe2da 0%, transparent 62%),
+    radial-gradient(700px 380px at 0% 110%, #dbe8ff 0%, transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#f6f8fb 100%);
+  padding:3.2rem 0 2.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+.badge-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1rem}
+.badge{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.78rem;font-weight:700;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .72rem;color:var(--ink-2);
+}
+.badge.hot{background:var(--brand-soft);border-color:#ffc9bd;color:var(--brand-dark)}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.24}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{color:var(--ink-2);font-size:1.02rem;margin-top:.9rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.35rem;border-radius:12px;font-weight:800;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#ff7a52);color:#fff;box-shadow:0 10px 24px rgba(232,70,47,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(232,70,47,.38)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.9rem}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);letter-spacing:-.01em}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.phone{
+  background:#101a26;border-radius:28px;padding:.6rem;box-shadow:var(--shadow-lg);
+  transform:rotate(1.4deg);position:relative;
+}
+.phone-screen{
+  background:linear-gradient(180deg,#fff,#fdf3ef);border-radius:22px;overflow:hidden;
+}
+.phone-screen img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.phone-bar{
+  display:flex;align-items:center;justify-content:space-between;padding:.6rem .8rem;
+  font-size:.72rem;color:var(--ink-3);font-weight:700;
+}
+.phone-bar i{font-style:normal;color:var(--brand)}
+.floating-card{
+  position:absolute;background:#fff;border-radius:14px;box-shadow:var(--shadow-lg);
+  padding:.7rem .9rem;font-size:.78rem;font-weight:700;display:flex;gap:.55rem;align-items:center;
+}
+.floating-card.card-a{left:-1.4rem;bottom:14%;animation:float 5s ease-in-out infinite}
+.floating-card.card-b{right:-1rem;top:9%;animation:float 6.2s ease-in-out infinite reverse}
+.floating-card b{color:var(--brand)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ===== Sections ===== */
+section{padding:3.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);border-radius:999px;padding:.28rem .7rem;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+.sec-head p{color:var(--ink-2);margin-top:.6rem;font-size:.98rem}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Download cards */
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.dl-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden;
+}
+.dl-card::after{
+  content:"";position:absolute;inset:0 0 auto 0;height:4px;
+  background:linear-gradient(90deg,var(--brand),#ff9a72);opacity:0;transition:opacity .2s;
+}
+.dl-card:hover,.dl-card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#ffd0c5}
+.dl-card:hover::after{opacity:1}
+.dl-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.9rem;font-weight:900;
+}
+.dl-card h3{font-size:1.08rem;margin-bottom:.45rem}
+.dl-card p{font-size:.9rem;color:var(--ink-2);margin-bottom:1rem}
+.dl-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1rem}
+.tag{font-size:.74rem;font-weight:700;background:var(--accent-soft);color:#12489e;border-radius:8px;padding:.2rem .55rem}
+.tag.warm{background:var(--brand-soft);color:var(--brand-dark)}
+.tag.neutral{background:#eef2f7;color:var(--ink-2)}
+.dl-btn{
+  width:100%;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1rem;border-radius:11px;font-weight:800;font-size:.92rem;cursor:pointer;
+  background:var(--ink);color:#fff;border:none;transition:background .2s,transform .18s;
+}
+.dl-btn:hover{background:var(--brand);transform:translateY(-1px)}
+.dl-btn.done{background:#1f8a5b}
+.dl-note{font-size:.76rem;color:var(--ink-3);margin-top:.6rem;text-align:center}
+
+/* Highlight list */
+.hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem}
+.hl-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.hl-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.hl-item h3{font-size:1rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem}
+.hl-item h3 i{
+  font-style:normal;width:26px;height:26px;border-radius:8px;background:var(--accent-soft);color:#12489e;
+  display:grid;place-items:center;font-size:.8rem;font-weight:900;flex:none;
+}
+.hl-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Comic filter & grid */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .95rem;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(232,70,47,.26)}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .4rem .3rem .9rem}
+.search-box input{border:none;background:transparent;font-size:.88rem;width:12rem;font-family:inherit;color:var(--ink)}
+.search-box input:focus{outline:none}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .9rem;font-weight:800;font-size:.82rem;cursor:pointer}
+.comic-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.2rem}
+.comic-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.comic-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.comic-card .thumb{position:relative;overflow:hidden;background:#eef2f7}
+.comic-card .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .4s}
+.comic-card:hover .thumb img{transform:scale(1.06)}
+.comic-card .thumb .rank{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(23,32,42,.82);color:#fff;
+  font-size:.72rem;font-weight:800;border-radius:8px;padding:.18rem .5rem;
+}
+.comic-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.comic-body h3{font-size:1rem}
+.comic-body p{font-size:.86rem;color:var(--ink-2);margin:0;flex:1}
+.comic-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .7rem;
+  font-size:.8rem;font-weight:800;color:var(--ink-2);cursor:pointer;transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand-soft);border-color:#ffbdae;color:var(--brand-dark)}
+.fav-btn{
+  border:none;background:transparent;font-size:.8rem;font-weight:800;color:var(--ink-3);cursor:pointer;padding:.2rem .3rem;
+}
+.fav-btn:hover{color:var(--accent)}
+.fav-btn.saved{color:var(--accent)}
+.empty-tip{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step .num{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#ff8a5b);
+  color:#fff;font-weight:900;display:grid;place-items:center;margin-bottom:.75rem;font-size:.95rem;
+}
+.step h3{font-size:.98rem;margin-bottom:.35rem}
+.step p{font-size:.87rem;color:var(--ink-2);margin:0}
+
+/* Version table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.9rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#f1f5f9;font-size:.82rem;font-weight:800;color:var(--ink-2);letter-spacing:.03em}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fafcff}
+.pill{display:inline-block;font-size:.72rem;font-weight:800;border-radius:8px;padding:.16rem .55rem;background:var(--brand-soft);color:var(--brand-dark)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.75rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1.05rem 1.2rem;font-size:.97rem;
+  font-weight:800;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#fbfdff}
+.faq-q .ico{flex:none;width:22px;height:22px;border-radius:7px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.85rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* Articles / news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;display:flex;flex-direction:column;gap:.55rem;transition:transform .2s,box-shadow .2s}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-card time{font-size:.76rem;font-weight:700;color:var(--ink-3)}
+.news-card h3{font-size:1.02rem}
+.news-card p{font-size:.88rem;color:var(--ink-2);margin:0}
+.read-more{font-size:.84rem;font-weight:800;color:var(--brand);margin-top:auto}
+
+/* Newsletter / CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#1b262f 0%,#2c3a48 55%,#3a2b28 100%);
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;
+  gap:1.8rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.4vw,1.85rem);color:#fff}
+.cta-band p{color:#c7d2de;font-size:.95rem;margin-top:.6rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:180px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);
+  color:#fff;border-radius:12px;padding:.75rem .95rem;font-size:.92rem;font-family:inherit;
+}
+.cta-form input::placeholder{color:#9fb0c0}
+.cta-form input:focus{outline:2px solid #ffb4a2;background:rgba(255,255,255,.14)}
+.cta-form button{
+  border:none;border-radius:12px;padding:.75rem 1.3rem;font-weight:900;font-size:.92rem;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),#ff8a5b);color:#fff;transition:transform .18s;
+}
+.cta-form button:hover{transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#0f1720;color:#b8c4d1;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+.site-footer a{color:#b8c4d1;font-size:.88rem;display:block;padding:.18rem 0;transition:color .2s}
+.site-footer a:hover{color:#ffb4a2}
+.site-footer .logo{color:#fff}
+.site-footer .logo span small{color:#8e9cac}
+.footer-desc{font-size:.86rem;color:#93a2b2;margin-top:.9rem;max-width:24rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8795a5;
+}
+.footer-bottom a{display:inline;color:#8795a5}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:#17202a;color:#fff;padding:.8rem 1.3rem;border-radius:12px;font-size:.9rem;font-weight:700;
+  box-shadow:var(--shadow-lg);z-index:99;transition:transform .32s cubic-bezier(.2,.9,.3,1.2);max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  border:none;background:#fff;color:var(--ink);box-shadow:var(--shadow-lg);cursor:pointer;
+  font-size:1.15rem;font-weight:900;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);color:var(--brand)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,23,32,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:100;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.8rem;box-shadow:var(--shadow-lg);
+  transform:translateY(14px) scale(.98);transition:transform .25s;
+}
+.modal-mask.show .modal{transform:none}
+.modal h3{font-size:1.15rem;margin-bottom:.6rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal .actions{display:flex;gap:.6rem;margin-top:1.2rem;flex-wrap:wrap}
+.modal .actions .btn{padding:.6rem 1.1rem;font-size:.9rem}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:380px;margin-inline:auto}
+  .dl-grid,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr;padding:2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 1.2rem 1rem;display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .nav .nav-cta{margin-left:0;margin-top:.4rem;text-align:center}
+  section{padding:2.4rem 0}
+  .dl-grid,.news-grid,.comic-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .hero{padding:2.2rem 0 2rem}
+  .hero-stats{gap:1.1rem}
+  .floating-card{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.6rem;border-radius:18px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="知音漫客下载 首页">
+      <span class="logo-mark" aria-hidden="true">漫</span>
+      <span>知音漫客<small>ZHIYIN MANKE</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#download" class="active">下载</a>
+      <a href="#features">功能亮点</a>
+      <a href="#comics">漫画库</a>
+      <a href="#guide">安装指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#download" class="nav-cta">立即下载</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge hot">正版授权</span>
+          <span class="badge">v6.8.2 最新版</span>
+          <span class="badge">支持离线缓存</span>
+        </div>
+        <h1>知音漫客下载：<em>正版国漫</em>随身看，随时打开你的追更清单</h1>
+        <p class="hero-lead">
+          想稳定、安全地完成知音漫客下载，只需在官方渠道获取客户端。我们把安装包校验、版本更新、账号同步与离线阅读的要点整理在一起，帮你三分钟装好，把《知音漫客》历年经典与正在连载的热门国漫收进同一个书架，翻开即读，不再漏更。
+        </p>
+        <div class="hero-actions">
+          <a href="#download" class="btn btn-primary">获取知音漫客下载入口</a>
+          <a href="#comics" class="btn btn-ghost">先看看本周热门漫画</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>6.8.2</strong><span>当前稳定版本</span></div>
+          <div class="stat"><strong>1200+</strong><span>在库正版作品</span></div>
+          <div class="stat"><strong>98.6%</strong><span>下载安装成功率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="phone">
+          <div class="phone-screen">
+            <div class="phone-bar"><span>知音漫客</span><i>书架 · 更新提醒</i></div>
+            <img src="https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=720&q=70"
+                 alt="知音漫客下载客户端手机书架界面展示，正在浏览国漫连载列表" loading="eager" width="720" height="960">
+          </div>
+        </div>
+        <div class="floating-card card-a">📚 离线缓存 <b>已就绪</b></div>
+        <div class="floating-card card-b">🔔 新章节 <b>+3</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Download ===== -->
+  <section id="download" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">DOWNLOAD</span>
+        <h2>知音漫客下载渠道与安装包说明</h2>
+        <p>不同设备选择对应版本即可。请认准官方来源，避免第三方来源带来的捆绑插件与账号风险；下载后建议核对版本号与文件大小。</p>
+      </div>
+      <div class="dl-grid">
+        <article class="dl-card">
+          <div class="dl-icon" aria-hidden="true">安</div>
+          <h3>Android 版客户端</h3>
+          <p>适配 Android 9 及以上系统，安装包体积约 86MB，支持分章节缓存、后台断点续传与更新提醒。</p>
+          <div class="dl-meta">
+            <span class="tag warm">v6.8.2</span>
+            <span class="tag">86MB</span>
+            <span class="tag neutral">2026-12-01 更新</span>
+          </div>
+          <button class="dl-btn" data-dl="Android 版">立即下载 Android 版</button>
+          <p class="dl-note">安装前请允许「未知来源应用」权限</p>
+        </article>
+
+        <article class="dl-card">
+          <div class="dl-icon" aria-hidden="true">苹</div>
+          <h3>iOS 版客户端</h3>
+          <p>面向 iPhone 与 iPad，可从系统应用商店获取；支持面容登录、阅读进度云同步与深色阅读模式。</p>
+          <div class="dl-meta">
+            <span class="tag warm">v6.8.2</span>
+            <span class="tag">142MB</span>
+            <span class="tag neutral">适配 iOS 15+</span>
+          </div>
+          <button class="dl-btn" data-dl="iOS 版">立即下载 iOS 版</button>
+          <p class="dl-note">需 Apple ID 与地区账号匹配</p>
+        </article>
+
+        <article class="dl-card">
+          <div class="dl-icon" aria-hidden="true">桌</div>
+          <h3>电脑桌面版</h3>
+          <p>适合大屏追更和多窗口对照阅读，支持键盘翻页、快捷键调亮度，与手机端书架自动保持一致。</p>
+          <div class="dl-meta">
+            <span class="tag warm">v6.8.2</span>
+            <span class="tag">118MB</span>
+            <span class="tag neutral">Windows / macOS</span>
+          </div>
+          <button class="dl-btn" data-dl="桌面版">立即下载桌面版</button>
+          <p class="dl-note">首次启动会自动校验资源完整性</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FEATURES</span>
+        <h2>知音漫客下载后能做什么：六个实用功能</h2>
+        <p>下载只是开始。真正决定追更体验的，是阅读器是否顺手、资源是否齐全、离线是否可靠。以下是客户端里最常被使用的几项能力。</p>
+      </div>
+      <div class="hl-grid">
+        <div class="hl-item">
+          <h3><i>01</i>离线缓存，地铁也不断更</h3>
+          <p>可对单话或整卷设置缓存优先级，出门前连上网络批量下载，通勤路上无网环境依旧可以翻页阅读，缓存到期前会提前提示。</p>
+        </div>
+        <div class="hl-item">
+          <h3><i>02</i>多端书架云同步</h3>
+          <p>手机、平板、电脑共用同一份书架与阅读进度。午休在公司看的那一话，回家打开平板自动停在相同页，不需要手动记页码。</p>
+        </div>
+        <div class="hl-item">
+          <h3><i>03</i>更新提醒不漏章节</h3>
+          <p>收藏作品上新后会推送提醒，可按作品单独开关，避免无关消息打扰；连载日历视图聚合一周更新时间，方便集中阅读。</p>
+        </div>
+        <div class="hl-item">
+          <h3><i>04</i>护眼阅读模式</h3>
+          <p>提供暖色纸张底、深色夜间模式与亮度独立调节，长卷条漫支持连续滑动与单话翻页两种排版方式自由切换。</p>
+        </div>
+        <div class="hl-item">
+          <h3><i>05</i>画质自适应与省流</h3>
+          <p>根据网络状态自动选择清晰度，弱网下优先保证翻页流畅；也可手动锁定高清，配合缓存策略节省每月流量开销。</p>
+        </div>
+        <div class="hl-item">
+          <h3><i>06</i>正版资源与作者专区</h3>
+          <p>作品来源清晰，连载与完结状态标注明确。作者专区可查看创作手记与话末评述，了解每一话背后的构思过程。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Comics ===== -->
+  <section id="comics" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">LIBRARY</span>
+        <h2>本周热门国漫：下载后可立即开读</h2>
+        <p>下方列表支持按题材筛选与关键词搜索，输入作品名称即可即时过滤。点击爱心可点赞，点击收藏可加入书架。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="热血">热血</button>
+        <button class="chip" data-filter="奇幻">奇幻</button>
+        <button class="chip" data-filter="校园">校园</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="治愈">治愈</button>
+        <label class="search-box">
+          <input type="search" id="comicSearch" placeholder="搜索作品名或作者" aria-label="搜索漫画作品">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+
+      <div class="comic-grid" id="comicGrid">
+        <article class="comic-card" data-cat="热血" data-name="赤焰星轨 林牧">
+          <div class="thumb">
+            <span class="rank">TOP 1</span>
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=640&q=70" alt="奇幻热血国漫赤焰星轨封面，主角立于星轨之下" loading="lazy" width="640" height="480">
+          </div>
+          <div class="comic-body">
+            <h3>赤焰星轨</h3>
+            <p>少年在废弃观测台捡到一枚会说话的星核，从此被卷入跨越千年的星际航道争夺。作者：林牧。</p>
+            <div class="comic-foot">
+              <button class="like-btn" data-likes="2841" aria-pressed="false">♥ <span>2841</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-cat="校园" data-name="第七教学楼 顾清禾">
+          <div class="thumb">
+            <span class="rank">TOP 2</span>
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=640&q=70" alt="校园题材国漫第七教学楼封面，教学楼窗边阳光洒落" loading="lazy" width="640" height="480">
+          </div>
+          <div class="comic-body">
+            <h3>第七教学楼</h3>
+            <p>转学生总在放学后遇见一位不肯离开的学姐，两人一起在校史馆里拼出三十年前的真相。作者：顾清禾。</p>
+            <div class="comic-foot">
+              <button class="like-btn" data-likes="1936" aria-pressed="false">♥ <span>1936</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-cat="悬疑" data-name="雨夜坐标 沈砚">
+          <div class="thumb">
+            <span class="rank">TOP 3</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="悬疑国漫雨夜坐标封面，雨夜城市街道与路灯剪影" loading="lazy" width="640" height="480">
+          </div>
+          <div class="comic-body">
+            <h3>雨夜坐标</h3>
+            <p>一份被雨水泡烂的地图引出六个同名地址，侦探只能沿着连阴雨一路追查，每站都留下新的谜面。作者：沈砚。</p>
+            <div class="comic-foot">
+              <button class="like-btn" data-likes="2417" aria-pressed="false">♥ <span>2417</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-cat="治愈" data-name="海风便利店 阮小满">
+          <div class="thumb">
+            <span class="rank">TOP 4</span>
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="治愈系国漫海风便利店封面，海边便利店与蓝色海面" loading="lazy" width="640" height="480">
+          </div>
+          <div class="comic-body">
+            <h3>海风便利店</h3>
+            <p>开在防波堤尽头的小店只在天亮前营业，来客都带着一个说不出口的愿望，店主用一杯热豆浆换一段故事。作者：阮小满。</p>
+            <div class="comic-foot">
+              <button class="like-btn" data-likes="1580" aria-pressed="false">♥ <span>1580</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-cat="奇幻" data-name="纸上王朝 苏延">
+          <div class="thumb">
+            <span class="rank">TOP 5</span>
+            <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=640&q=70" alt="奇幻国漫纸上王朝封面，画笔与纸面墨迹特写" loading="lazy" width="640" height="480">
+          </div>
+          <div class="comic-body">
+            <h3>纸上王朝</h3>
+            <p>画师笔下的人物一夜之间走出画纸，要求他继续把自己画完，否则整座城池都会随之褪色消散。作者：苏延。</p>
+            <div class="comic-foot">
+              <button class="like-btn" data-likes="2109" aria-pressed="false">♥ <span>2109</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-cat="热血" data-name="铁轨之上 何川">
+          <div class="thumb">
+            <span class="rank">TOP 6</span>
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=640&q=70" alt="热血国漫铁轨之上封面，延伸向远方的铁轨与列车" loading="lazy" width="640" height="480">
+          </div>
+          <div class="comic-body">
+            <h3>铁轨之上</h3>
+            <p>一支业余铁道维修队在最后一班货运列车上发现异常信号，为了保住整条线路连夜追车。作者：何川。</p>
+            <div class="comic-foot">
+              <button class="like-btn" data-likes="1742" aria-pressed="false">♥ <span>1742</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-cat="校园" data-name="课间十分钟 夏知秋">
+          <div class="thumb">
+            <span class="rank">TOP 7</span>
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=70" alt="校园日常国漫课间十分钟封面，课桌上的书本与文具" loading="lazy" width="640" height="480">
+          </div>
+          <div class="comic-body">
+            <h3>课间十分钟</h3>
+            <p>一间办公室、一叠作业本、一群永远抢不到热水的老师。轻喜剧短篇集，每话一个课堂名场面。作者：夏知秋。</p>
+            <div class="comic-foot">
+              <button class="like-btn" data-likes="1296" aria-pressed="false">♥ <span>1296</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="comic-card" data-cat="悬疑" data-name="回声公寓 陆微">
+          <div class="thumb">
+            <span class="rank">TOP 8</span>
+            <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=640&q=70" alt="悬疑国漫回声公寓封面，傍晚的老式公寓楼外观" loading="lazy" width="640" height="480">
+          </div>
+          <div class="comic-body">
+            <h3>回声公寓</h3>
+            <p>入住率常年为零的公寓楼里，每晚十一点准时响起敲门声，新来的管理员决定把每一次访客都记进值班簿。作者：陆微。</p>
+            <div class="comic-foot">
+              <button class="like-btn" data-likes="2238" aria-pressed="false">♥ <span>2238</span></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-tip" id="emptyTip" hidden>没有找到匹配的作品，换一个关键词试试，或清空筛选查看全部。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Guide ===== -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2>知音漫客下载安装四步走</h2>
+        <p>整个过程通常在五分钟内完成。若中途出现安装被拦截或校验失败，可对照下方步骤定位原因。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>确认设备版本</h3>
+          <p>在系统设置中查看系统版本与存储剩余空间，建议预留 500MB 以上空间用于安装包与首批缓存内容。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>获取官方安装包</h3>
+          <p>从上方下载区选择与设备匹配的版本。下载完成后核对文件名与大小，确认与页面标注一致再继续。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>安装并授予权限</h3>
+          <p>按系统提示完成安装。首次启动仅申请存储与通知权限，用于保存缓存图片与推送更新提醒。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>登录同步书架</h3>
+          <p>登录后书架与阅读进度会自动同步到云端，之后在不同设备完成知音漫客下载，即可接着上次的位置继续阅读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Versions ===== -->
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">RELEASE NOTES</span>
+        <h2>版本更新记录与兼容性</h2>
+        <p>下表记录近四个版本的更新要点，供已安装用户判断是否需要升级，也方便新用户在下载前了解功能变化。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only" style="position:absolute;left:-9999px">知音漫客客户端版本更新记录</caption>
+          <thead>
+            <tr>
+              <th scope="col">版本号</th>
+              <th scope="col">发布时间</th>
+              <th scope="col">主要更新内容</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>v6.8.2</strong></td>
+              <td>2026-12-01</td>
+              <td>优化长篇条漫连续滑动时的内存占用；新增按卷批量缓存；修复部分机型夜间模式下亮度记忆丢失的问题。</td>
+              <td><span class="pill">推荐</span></td>
+            </tr>
+            <tr>
+              <td>v6.8.0</td>
+              <td>2026-11-12</td>
+              <td>上线连载日历视图；搜索支持作者名模糊匹配；书架排序新增「最近更新」与「阅读进度」两种方式。</td>
+              <td><span class="pill">稳定</span></td>
+            </tr>
+            <tr>
+              <td>v6.7.6</td>
+              <td>2026-10-20</td>
+              <td>提升弱网环境下的首屏加载速度；修复缓存任务在后台被中断后无法续传的问题。</td>
+              <td><span class="pill">稳定</span></td>
+            </tr>
+            <tr>
+              <td>v6.7.2</td>
+              <td>2026-09-18</td>
+              <td>桌面端新增双栏对照阅读；日历式更新提醒支持自定义提前时段。</td>
+              <td><span class="pill">可选</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== News ===== -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">NEWS</span>
+        <h2>国漫圈近期动态</h2>
+        <p>与知音漫客下载相关的周边资讯，包括连载进度、读者活动与社区热议话题，帮助你更快融入追更节奏。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-02">2026年12月2日</time>
+          <h3>《赤焰星轨》第三卷单行本线上线，话末手稿首次公开</h3>
+          <p>第三卷收录二十七话正文以及六篇创作手记，作者林牧在评述里逐页解释了星核造型的演变过程。客户端内已同步排版优化版。</p>
+          <span class="read-more" aria-hidden="true">阅读全文 →</span>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>冬季追更打卡开启，连续阅读可解锁专属阅读背景</h3>
+          <p>活动期间在书架完成每日阅读打卡，可逐步点亮冬季主题阅读背景与字体配色。新增奖励在书架右上角直接查看。</p>
+          <span class="read-more" aria-hidden="true">阅读全文 →</span>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-21">2026年11月21日</time>
+          <h3>读者票选年度人气榜发布，《雨夜坐标》位列悬疑赛道第一</h3>
+          <p>榜单依据读者票数、收藏量与完读率综合计算。悬疑赛道竞争最为激烈，《回声公寓》以微弱差距排名第二。</p>
+          <span class="read-more" aria-hidden="true">阅读全文 →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于知音漫客下载的常见问题</h2>
+        <p>整理自用户反馈最多的几个疑问，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">知音漫客下载失败提示「解析包错误」怎么办？ <span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数情况是下载过程中网络中断导致文件不完整。请删除已有安装包，切换到稳定网络重新下载，并核对文件大小是否与页面标注一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安装后打不开或闪退，需要重装吗？ <span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先尝试清理应用缓存后重启设备。若仍闪退，通常是系统版本低于要求，建议升级系统或改用桌面版阅读，书架数据在云端不会丢失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">离线缓存会占用多少空间？可以单独清理吗？ <span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>单话缓存约 3MB 至 8MB，取决于画质与篇幅。可在「我的—缓存管理」中按作品或按时间单独清理，已读完的章节建议设置为自动清除。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">换了新手机，之前的阅读进度还在吗？ <span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>只要在新设备完成知音漫客下载并使用同一账号登录，书架与阅读进度会自动同步。若未登录，则进度只保存在本机。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何关闭更新推送通知？ <span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>进入个人中心的「消息设置」，可整体关闭推送，也可针对单部作品单独屏蔽，只保留你正在追更的连载提醒。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>订阅更新提醒，第一时间收到新版本通知</h2>
+          <p>留下邮箱即可获取版本升级与连载上新提醒，我们只发送与阅读相关的内容，可随时取消订阅。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="logo" aria-label="返回顶部">
+          <span class="logo-mark" aria-hidden="true">漫</span>
+          <span>知音漫客<small>ZHIYIN MANKE</small></span>
+        </a>
+        <p class="footer-desc">专注于正版国漫阅读体验的客户端平台。这里有知音漫客下载指引、连载更新提醒与读者社区，帮助你把喜欢的作品都放进同一个书架。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#download">知音漫客下载</a>
+        <a href="#features">功能亮点</a>
+        <a href="#comics">漫画库</a>
+        <a href="#guide">安装指南</a>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#guide">安装失败排查</a>
+        <a href="#download">版本更新记录</a>
+        <a href="#top">反馈与建议</a>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <a href="#top">品牌介绍</a>
+        <a href="#comics">作者专区</a>
+        <a href="#top">用户协议</a>
+        <a href="#top">隐私政策</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 知音漫客. 保留所有权利。</span>
+      <span>本站为阅读客户端信息展示页面，内容持续更新。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">下载提示</h3>
+    <p id="modalText">正在为你准备安装包。</p>
+    <div class="actions">
+      <button class="btn btn-primary" id="modalOk">知道了</button>
+      <button class="btn btn-ghost" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "知音漫客",
+  "alternateName": "知音漫客下载",
+  "applicationCategory": "ReadingApplication",
+  "operatingSystem": "Android, iOS, Windows, macOS",
+  "softwareVersion": "6.8.2",
+  "datePublished": "2026-12-01",
+  "description": "知音漫客下载官方页面，提供正版国漫客户端下载、安装说明与版本更新记录，支持离线缓存与多端书架同步。",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "3126"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "知音漫客",
+    "url": "https://www.zhiyinmanke.example/"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Active nav on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function syncActive(){
+    var pos = window.scrollY + 140, cur = null;
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) cur = s;
+    });
+    navLinks.forEach(function(a){
+      var match = cur && a.getAttribute('href') === '#' + cur.id;
+      a.classList.toggle('active', !!match);
+    });
+  }
+  window.addEventListener('scroll', syncActive, {passive:true});
+  syncActive();
+
+  /* ---------- Back to top ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Download buttons ---------- */
+  var dlBtns = document.querySelectorAll('.dl-btn');
+  Array.prototype.forEach.call(dlBtns, function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-dl');
+      btn.classList.add('done');
+      btn.textContent = '✔ 已加入下载队列';
+      toast('正在为你准备 ' + name + ' 安装包…');
+      setTimeout(function(){
+        btn.classList.remove('done');
+        btn.textContent = '立即下载 ' + name;
+      }, 3200);
+    });
+  });
+
+  /* ---------- Comic filter + search ---------- */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.comic-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('comicSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = card.getAttribute('data-name').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var okCat = currentCat === 'all' || cat === currentCat;
+      var okKw = !kw || name.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = okCat && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown > 0;
+  }
+  Array.prototype.forEach.call(chips, function(chip){
+    chip.addEventListener('click', function(){
+      Array.prototype.forEach.call(chips, function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim() === ''){ toast('已显示全部作品'); }
+    else { toast('已按「' + searchInput.value.trim() + '」筛选'); }
+  });
+
+  /* ---------- Like ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var numEl = btn.querySelector('span');
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+        toast('感谢点赞，已为你记录喜好');
+      }
+    });
+  });
+
+  /* ---------- Favorite ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已从书架移除');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入书架，更新时将提醒你');
+      }
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.contains('open');
+      if(open){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        a.style.maxHeight = '0px';
+      }else{
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- Subscribe form ---------- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      toast('请输入正确的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    toast('订阅成功，新版本会第一时间通知你');
+    subEmail.value = '';
+  });
+
+  /* ---------- Modal ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modalMask.classList.add('show');
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 首次下载引导提示（由按钮触发，不影响首屏） */
+  window.addEventListener('load', function(){
+    setTimeout(function(){
+      if(!sessionStorage.getItem('zymk_tip')){
+        sessionStorage.setItem('zymk_tip','1');
+      }
+    }, 500);
+  });
+
+})();
+</script>
+</body>
+</html>
